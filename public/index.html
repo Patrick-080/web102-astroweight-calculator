@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Astro Weight Calculator</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <section class="section">
+    <div class="container">
+      <div class="box">
+
+        <h1 class="title has-text-centered">Astro Weight Calculator</h1>
+
+        <div class="field">
+          <div class="control">
+            <input id="user-weight" class="input" type="number" placeholder="Weight (lbs)" />
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="control">
+            <div class="select is-fullwidth">
+              <select id="planets">
+                <option value="Pluto">Pluto</option>
+                <option value="Neptune">Neptune</option>
+                <option value="Uranus">Uranus</option>
+                <option value="Saturn">Saturn</option>
+                <option value="Jupiter">Jupiter</option>
+                <option value="Mars">Mars</option>
+                <option value="Moon">Moon</option>
+                <option value="Earth">Earth</option>
+                <option value="Venus">Venus</option>
+                <option value="Mercury">Mercury</option>
+                <option value="Sun">Sun</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <button id="calculate-button" class="button is-primary is-fullwidth">
+          Calculate Weight
+        </button>
+
+        <p id="output" class="has-text-centered mt-4"></p>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
